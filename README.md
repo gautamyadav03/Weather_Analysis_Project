@@ -54,7 +54,7 @@ Develop a Power BI dashboard for weather monitoring and historical weather analy
 
 ##  Dashboard Preview
 ### Overview Page
-![Weather Analytics Dashboard](dashboard overview.PNG)
+![Weather Analytics Dashboard](dashboard%20overview%20excel.png)
 
 **Highlights:**
 - Hottest City → **Miami**
