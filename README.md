@@ -74,7 +74,7 @@ Develop a multi-page Power BI dashboard for weather monitoring and historical we
 
 ##  Dashboard Preview
 ### Overview Page
-![Weather Analytics Dashboard](dashboard overview.PNG)
+![Weather Analytics Dashboard](dashboard%20overview%20excel.png)
 
 ### Power BI Report Pages
 | Page | What it shows |
