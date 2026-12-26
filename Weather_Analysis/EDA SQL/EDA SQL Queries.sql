@@ -95,22 +95,15 @@ from weather_data w left join city_attribute c on w.city=c.city
 group by w.city,c.latitude;
 
 
--- 10. What are the consequences of prolonged periods of extreme cold or heat in specific cities? How do residents adapt to such conditions?
 
--- 11. Investigate whether temperature anomalies (unusual deviations from the norm) coincide with certain events or environmental factors in specific cities.
-
--- 12. Analyze the impact of temperature on energy consumption patterns in cities. Are there noticeable trends or correlations?
-
--- 13. How do specific wind patterns impact air quality and pollution dispersion in urban areas? Analyze wind direction data for insights.
-
--- 14. Identify cities prone to strong winds and the potential consequences, such as increased risk of natural disasters or challenges for transportation.
+-- 10. Identify cities prone to strong winds and the potential consequences, such as increased risk of natural disasters or challenges for transportation.
 select city,max(wind_speed)
 from weather_data
 group by city;
 
 
 
--- 15. Explore whether wind speed and direction influence the frequency and severity of weather-related events (e.g., hurricanes, storms) in coastal cities.
+-- 11. Explore whether wind speed and direction influence the frequency and severity of weather-related events (e.g., hurricanes, storms) in coastal cities.
 select city,max(wind_speed) as Max_Speed,round(avg(wind_speed)) as Avg_Wind_Speed,round(avg(wind_direction)) as Wnd_Direct,count(*) as No_of_storms
 from weather_data 
 where city in ("Vancouver","Seattle","San Francisco","Los Angeles","San Diego","Boston","New York","Jacksonville","Miami","Nahariyya","Haifa","Tel Aviv District","Eilat") and (weather_description like "%storm%" or weather_description like "%hurricane%" or weather_description like "%tornado%")
